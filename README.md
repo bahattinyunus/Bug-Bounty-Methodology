@@ -96,3 +96,7 @@ Bulunan her zafiyet, triyaj ekibine en net bilgiyi sunmak adına şu formatta d�
 
 ---
 *Yasal Uyarı: Bu depoda yer alan bilgiler sadece eğitim amaçlıdır. İzin alınmadan sistemler üzerinde test yapılması yasa dışıdır. Her zaman program politikalarına ve "Etik Kurallara" uygun hareket edilmelidir.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
