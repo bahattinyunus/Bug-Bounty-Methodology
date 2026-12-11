@@ -97,6 +97,14 @@ Bulunan her zafiyet, triyaj ekibine en net bilgiyi sunmak adına şu formatta d�
 ---
 *Yasal Uyarı: Bu depoda yer alan bilgiler sadece eğitim amaçlıdır. İzin alınmadan sistemler üzerinde test yapılması yasa dışıdır. Her zaman program politikalarına ve "Etik Kurallara" uygun hareket edilmelidir.*
 
+<!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+  </a>
 </p>
+
+<p align="center">
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
